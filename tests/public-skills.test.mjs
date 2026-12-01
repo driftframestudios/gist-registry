@@ -434,7 +434,7 @@ test("a newly withheld skill stays outside the catalog and public source package
     selection.skills.sort((left, right) => left.name.localeCompare(right.name));
     await writeJson(selectionPath, selection);
     const model = await loadPublicSkills({ root, sourceSha: fixedSourceRevision });
-    assert.deepEqual(model.withheldNames, [name]);
+    assert.deepEqual(model.withheldNames, ["pdf-evidence-sampling", name]);
     assert.deepEqual(model.catalog.skills.map(skill => skill.name), expectedPublicReady);
     assert.equal(JSON.stringify(model.catalog).includes(name), false);
 

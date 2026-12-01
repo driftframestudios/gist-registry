@@ -34,6 +34,8 @@ named mechanisms; domain validity, clinical or biological inference, new
 workloads and audience comprehension receive their own observations. The
 composition route separates visual inspection from automated geometry checks.
 
+For a delivered document, use [PDF evidence sampling](pdf-evidence-sampling/README.md) and its [skill contract](pdf-evidence-sampling/SKILL.md) to choose a local observation before rendering or sharing pages.
+
 ## Visual contracts and executable receivers
 
 | Job | Skill | Material exercise |
