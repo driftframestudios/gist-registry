@@ -136,6 +136,19 @@
       "readinessNote": "Complete instruction and evidence package exercised in the scientific-practice refinement with synthetic controls and independent review; each reference names the observed scope and remaining receiving work."
     },
     {
+      "name": "pdf-evidence-sampling",
+      "sourcePath": ".agents/skills/pdf-evidence-sampling/SKILL.md",
+      "publicationStanding": "public_possible",
+      "evidenceStanding": "exercised",
+      "dependencies": [
+        ".agents/skills/pdf-evidence-sampling/README.md",
+        ".agents/skills/pdf-evidence-sampling/exercises/sample.py",
+        ".agents/skills/pdf-evidence-sampling/exercises/test_sample.py",
+        ".agents/skills/pdf-evidence-sampling/references/tool-selection.md"
+      ],
+      "readinessNote": "Local fixtures exercise author comparison and page selection. Review tool choices and an independent receiving use before public packaging."
+    },
+    {
       "name": "probe-bearing-exemplar-formation",
       "sourcePath": ".agents/skills/probe-bearing-exemplar-formation/SKILL.md",
       "publicationStanding": "public_ready",
